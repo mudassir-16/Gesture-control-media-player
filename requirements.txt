@@ -1,0 +1,6 @@
+mediapipe==0.10.21
+opencv-python==4.7.0.72
+pyautogui==0.9.53
+python-vlc==3.0.18121
+pillow==9.5.0
+customtkinter==5.1.2
